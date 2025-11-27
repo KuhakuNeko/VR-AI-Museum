@@ -1,0 +1,24 @@
+Assets/Dimitris Kostadimas/Logs/PlayerID.txt
+Assets/Dimitris Kostadimas/Logs/Chat/*
+Assets/Dimitris Kostadimas/Logs/Gaze/*
+Assets/Dimitris Kostadimas/Logs/Journey/*
+Assets/Dimitris Kostadimas/Logs/Survey/*
+Assets/Dimitris Kostadimas/Models/ggml-base.bin
+Assets/Dimitris Kostadimas/Models/ggml-medium.bin
+Assets/AssetStorePrefabs/*
+Library/
+Logs/
+Samples/
+Standard Assets/
+UserSettings/
+TextMesh Pro/
+Assets/XR
+Assets/XRI
+XR/
+XRI/
+Assets/AssetStorePrefabs.meta
+Assets/Samples.meta
+Assets/Standard Assets.meta
+Assets/TextMesh Pro.meta
+Assets/XR.meta
+Assets/XRI.meta

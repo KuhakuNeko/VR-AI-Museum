@@ -1,0 +1,2 @@
+The RAG content was created with the help of AI but lightly supervised by me (im not a museologist) so there may be inaccuracies. If anyone using this is a museologist or a historian and would like to contribute in this project please reach out to me.
+-Dimitris Kostadimas

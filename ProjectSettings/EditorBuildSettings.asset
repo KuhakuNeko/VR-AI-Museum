@@ -1,0 +1,23 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1045 &1
+EditorBuildSettings:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Scenes:
+  - enabled: 1
+    path: Assets/Dimitris Kostadimas/VR-AI Museum.unity
+    guid: 325f2d65992d09342a166851ada81f24
+  - enabled: 1
+    path: Assets/Dimitris Kostadimas/SurveyCollectMode.unity
+    guid: b5f70543e3db669478616d75a19ba0ec
+  m_configObjects:
+    Unity.XR.Oculus.Settings: {fileID: 11400000, guid: d730e2c2c3e46fc4994d4d2366212242,
+      type: 2}
+    com.unity.input.settings: {fileID: 11400000, guid: d6215de6496774c4daba1e2199b45f3b,
+      type: 2}
+    com.unity.input.settings.actions: {fileID: -944628639613478452, guid: c348712bda248c246b8c49b3db54643f,
+      type: 3}
+    com.unity.xr.management.loader_settings: {fileID: 11400000, guid: 2f7f3c55293fc3e48a5037d950ec4238,
+      type: 2}
+  m_UseUCBPForAssetBundles: 0
